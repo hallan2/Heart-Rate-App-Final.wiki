@@ -1,5 +1,5 @@
 Welcome to the Heart-Rate-App-Final wiki!
 
-Arduino Wearable Heart Rate Monitor with tracking application
+Arduino Heart Rate Monitor with Heart Rate Zones Application
 
 ECE 387 Individual Final Project
